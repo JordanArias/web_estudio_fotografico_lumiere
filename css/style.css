@@ -207,7 +207,8 @@ button {
    4. TOP BAR INFORMATIVA
 ================================== */
 .topbar {
-    display: none; /* Oculto en móviles pequeños por diseño limpio, visible desde tablet */
+    display: none;
+    /* Oculto en móviles pequeños por diseño limpio, visible desde tablet */
     width: 100%;
     background-color: #0A0A0C;
     border-bottom: 1px solid var(--color-border-subtle);
@@ -423,7 +424,8 @@ button {
 }
 
 .header__cta {
-    display: none; /* En móviles muy estrechos se prioriza el botón en el Hero y menú; se muestra desde 480px */
+    display: none;
+    /* En móviles muy estrechos se prioriza el botón en el Hero y menú; se muestra desde 480px */
     padding: 0.7rem 1.25rem;
 }
 
@@ -1499,7 +1501,7 @@ button {
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    color: #8B9CFF;
+    /* color: #8B9CFF; */
     font-weight: 600;
     text-decoration: underline;
     text-underline-offset: 3px;
