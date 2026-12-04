@@ -1285,7 +1285,7 @@ button {
     font-size: 0.75rem;
     border-top: 1px solid var(--color-border-subtle);
     padding-top: 4rem;
-    padding-bottom: 2rem;
+    padding-bottom: 0;
 }
 
 .footer__grid {
@@ -1428,7 +1428,7 @@ button {
 }
 
 .footer__bottom {
-    padding-top: 2rem;
+    padding-block: 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1461,6 +1461,53 @@ button {
 .footer__heart {
     color: #EF4444;
     font-size: 0.625rem;
+}
+
+/* Sección inferior: Créditos BizFlow */
+.footer__bizflow {
+    background-color: #000000e0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-block: 1.75rem;
+}
+
+.footer__bizflow-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    text-align: center;
+}
+
+.footer__bizflow-logo {
+    height: 2.5rem;
+    width: auto;
+    object-fit: contain;
+}
+
+.footer__bizflow-text {
+    font-size: 0.8125rem;
+    color: #D4D4D8;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+}
+
+.footer__bizflow-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: #8B9CFF;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color var(--transition-fast);
+}
+
+.footer__bizflow-link:hover {
+    color: #C084FC;
 }
 
 /* ==============================
