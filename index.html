@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumière Atelier Fotográfico | Capturando Emociones Atemporales</title>
+    <meta name="description" content="Lumière Atelier Fotográfico: servicios fotográficos profesionales de alta gama dedicados a inmortalizar bodas, retratos, eventos, moda, producto y naturaleza." />
+    <meta name="theme-color" content="#09090B" />
+
+    <!-- Preconexión a Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Hojas de estilo propias (Mobile First) -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+    <!-- ==============================
+         SECCIÓN: TOP BAR INFORMATIVA
+    ================================== -->
+    <div class="topbar" aria-label="Información de contacto rápida">
+        <div class="container topbar__inner">
+            <div class="topbar__left">
+                <span class="topbar__item">
+                    <i class="fa-solid fa-location-dot topbar__icon" aria-hidden="true"></i>
+                    Paseo de la Castellana 140, Madrid
+                </span>
+                <span class="topbar__divider" aria-hidden="true">|</span>
+                <span class="topbar__motto">✦ Capturando Momentos, Creando Historias ✦</span>
+            </div>
+            <div class="topbar__right">
+                <a class="topbar__link" href="tel:+34910234567">
+                    <i class="fa-solid fa-phone topbar__icon" aria-hidden="true"></i>
+                    +34 910 234 567
+                </a>
+                <a class="topbar__link" href="mailto:info@lumiereatelier.es">
+                    <i class="fa-regular fa-envelope topbar__icon" aria-hidden="true"></i>
+                    info@lumiereatelier.es
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==============================
+         SECCIÓN: HEADER Y NAVEGACIÓN
+    ================================== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <!-- Logotipo -->
+            <a class="header__brand" href="#inicio" aria-label="Lumière Atelier Fotográfico - Ir al inicio">
+                <div class="header__logo-emblem" aria-hidden="true">
+                    <div class="header__logo-diamond">
+                        <span class="header__logo-dot"></span>
+                    </div>
+                </div>
+                <div class="header__brand-text">
+                    <span class="header__brand-title">LUMIÈRE</span>
+                    <span class="header__brand-subtitle">Atelier Fotográfico</span>
+                </div>
+            </a>
+
+            <!-- Menú de navegación principal -->
+            <nav class="header__nav" id="main-nav" aria-label="Navegación principal">
+                <ul class="header__menu">
+                    <li class="header__menu-item"><a class="header__link is-active" href="#inicio">Inicio</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="#servicios">Servicios</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="#portafolio">Portafolio</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="#paquetes">Paquetes</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="#testimonios">Testimonios</a></li>
+                    <li class="header__menu-item"><a class="header__link" href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <!-- Acciones y botón hamburguesa móvil -->
+            <div class="header__actions">
+                <button type="button" class="btn btn--gold header__cta" data-open-booking data-package="Estándar — Editorial & Moda">
+                    Reservar Sesión
+                </button>
+                <button type="button" class="header__toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==============================
+             SECCIÓN: HERO PRINCIPAL
+        ================================== -->
+        <section class="hero" id="inicio">
+            <div class="container hero__grid">
+                <!-- Columna izquierda: Contenido -->
+                <div class="hero__content reveal">
+                    <p class="hero__tagline">
+                        <span class="hero__tagline-line" aria-hidden="true"></span>
+                        NO SOLO TOMAMOS FOTOS,
+                    </p>
+                    <h1 class="hero__title">
+                        Capturamos <br />
+                        <span>Emociones.</span> <br />
+                        <em class="hero__title-accent">Tú las Vives.</em>
+                    </h1>
+                    <p class="hero__description">
+                        Servicios fotográficos profesionales de alta gama dedicados a inmortalizar cada instante. Creamos recuerdos cinematográficos que trascienden el tiempo y conmueven generaciones.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--gold hero__btn" href="#paquetes" data-open-booking data-package="Estándar — Editorial & Moda">
+                            Reservar Sesión
+                        </a>
+                        <a class="btn btn--outline hero__btn" href="#portafolio">
+                            <span>Ver Portafolio</span>
+                            <i class="fa-solid fa-play hero__btn-icon" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Fotografía principal -->
+                <div class="hero__visual reveal">
+                    <div class="hero__glow" aria-hidden="true"></div>
+                    <div class="hero__image-wrapper">
+                        <img
+                            src="img/foto_portada.jpg"
+                            alt="Fotógrafo profesional capturando paisaje de montaña nevada con cámara de alta gama"
+                            class="hero__image"
+                            width="1080"
+                            height="1350"
+                            fetchpriority="high"
+                        />
+                        <div class="hero__overlay" aria-hidden="true"></div>
+                        <!-- Etiqueta flotante -->
+                        <div class="hero__badge">
+                            <div class="hero__badge-icon" aria-hidden="true">
+                                <i class="fa-solid fa-camera"></i>
+                            </div>
+                            <div class="hero__badge-text">
+                                <p class="hero__badge-title">10+ AÑOS</p>
+                                <p class="hero__badge-subtitle">DE EXCELENCIA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             SECCIÓN: SERVICIOS
+        ================================== -->
+        <section class="services" id="servicios" aria-label="Categorías de servicios fotográficos">
+            <div class="container">
+                <div class="services__grid">
+                    <!-- 1. Bodas -->
+                    <article class="services__item reveal" data-filter-target="bodas">
+                        <div class="services__icon-box" aria-hidden="true">
+                            <i class="fa-solid fa-ring"></i>
+                        </div>
+                        <h3 class="services__title">Bodas</h3>
+                        <p class="services__description">Momentos atemporales de tu gran día</p>
+                    </article>
+
+                    <!-- 2. Retratos -->
+                    <article class="services__item reveal" data-filter-target="retratos">
+                        <div class="services__icon-box" aria-hidden="true">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <h3 class="services__title">Retratos</h3>
+                        <p class="services__description">Expresiones naturales y de estudio</p>
+                    </article>
+
+                    <!-- 3. Eventos -->
+                    <article class="services__item reveal" data-filter-target="eventos">
+                        <div class="services__icon-box" aria-hidden="true">
+                            <i class="fa-regular fa-calendar-check"></i>
+                        </div>
+                        <h3 class="services__title">Eventos</h3>
+                        <p class="services__description">Corporativos y galas exclusivas</p>
+                    </article>
+
+                    <!-- 4. Moda -->
+                    <article class="services__item reveal" data-filter-target="moda">
+                        <div class="services__icon-box" aria-hidden="true">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="services__title">Moda</h3>
+                        <p class="services__description">Editorial y producciones comerciales</p>
+                    </article>
+
+                    <!-- 5. Producto -->
+                    <article class="services__item reveal" data-filter-target="producto">
+                        <div class="services__icon-box" aria-hidden="true">
+                            <i class="fa-solid fa-cube"></i>
+                        </div>
+                        <h3 class="services__title">Producto</h3>
+                        <p class="services__description">Fotografía publicitaria de lujo</p>
+                    </article>
+
+                    <!-- 6. Naturaleza -->
+                    <article class="services__item reveal" data-filter-target="naturaleza">
+                        <div class="services__icon-box" aria-hidden="true">
+                            <i class="fa-solid fa-mountain"></i>
+                        </div>
+                        <h3 class="services__title">Naturaleza</h3>
+                        <p class="services__description">Capturando la majestuosidad exterior</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             SECCIÓN: PORTAFOLIO
+        ================================== -->
+        <section class="portfolio" id="portafolio">
+            <div class="container">
+                <!-- Encabezado de Portafolio -->
+                <div class="portfolio__header reveal">
+                    <div>
+                        <span class="section-eyebrow">Nuestro Portafolio</span>
+                        <h2 class="section-title">Momentos Inmortales</h2>
+                    </div>
+                    <a class="portfolio__more-link" href="#contacto">
+                        <span>Ver todas las galerías</span>
+                        <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+                <!-- Grid de 5 tarjetas fotográficas -->
+                <div class="portfolio__grid">
+                    <!-- Tarjeta 1: Bodas -->
+                    <article class="portfolio__card reveal" data-category="bodas" tabindex="0" role="button" aria-label="Ver fotografía de Bodas: Historias de Amor">
+                        <img
+                            src="img/foto_6.jpg"
+                            alt="Pareja de novios celebrando su boda entre árboles"
+                            class="portfolio__image"
+                            width="800"
+                            height="1200"
+                            loading="lazy"
+                        />
+                        <div class="portfolio__overlay" aria-hidden="true"></div>
+                        <div class="portfolio__caption">
+                            <span class="portfolio__category">Bodas</span>
+                            <h3 class="portfolio__title">Historias de Amor</h3>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 2: Retratos -->
+                    <article class="portfolio__card reveal" data-category="retratos" tabindex="0" role="button" aria-label="Ver fotografía de Retratos: Gente & Expresión">
+                        <img
+                            src="img/foto_12.jpg"
+                            alt="Retrato artístico en estudio con arreglo floral e iluminación cálida"
+                            class="portfolio__image"
+                            width="800"
+                            height="1200"
+                            loading="lazy"
+                        />
+                        <div class="portfolio__overlay" aria-hidden="true"></div>
+                        <div class="portfolio__caption">
+                            <span class="portfolio__category">Retratos</span>
+                            <h3 class="portfolio__title">Gente &amp; Expresión</h3>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 3: Eventos -->
+                    <article class="portfolio__card reveal" data-category="eventos" tabindex="0" role="button" aria-label="Ver fotografía de Eventos: Celebraciones Vivas">
+                        <img
+                            src="img/foto_10.jpg"
+                            alt="Familia celebrando evento de bautizo con decoración dorada y globos"
+                            class="portfolio__image"
+                            width="800"
+                            height="1200"
+                            loading="lazy"
+                        />
+                        <div class="portfolio__overlay" aria-hidden="true"></div>
+                        <div class="portfolio__caption">
+                            <span class="portfolio__category">Eventos</span>
+                            <h3 class="portfolio__title">Celebraciones Vivas</h3>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 4: Producto -->
+                    <article class="portfolio__card reveal" data-category="producto" tabindex="0" role="button" aria-label="Ver fotografía de Producto: Detalles de Lujo">
+                        <img
+                            src="img/foto_8.jpg"
+                            alt="Fotografía gastronómica y de producto gourmet en fondo oscuro de estudio"
+                            class="portfolio__image"
+                            width="800"
+                            height="1200"
+                            loading="lazy"
+                        />
+                        <div class="portfolio__overlay" aria-hidden="true"></div>
+                        <div class="portfolio__caption">
+                            <span class="portfolio__category">Producto</span>
+                            <h3 class="portfolio__title">Detalles de Lujo</h3>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 5: Naturaleza -->
+                    <article class="portfolio__card portfolio__card--wide reveal" data-category="naturaleza" tabindex="0" role="button" aria-label="Ver fotografía de Naturaleza: Salvaje & Poética">
+                        <img
+                            src="img/foto_11.jpg"
+                            alt="Sesión fotográfica en entorno natural rodeado de bosque"
+                            class="portfolio__image"
+                            width="800"
+                            height="1200"
+                            loading="lazy"
+                        />
+                        <div class="portfolio__overlay" aria-hidden="true"></div>
+                        <div class="portfolio__caption">
+                            <span class="portfolio__category">Naturaleza</span>
+                            <h3 class="portfolio__title">Salvaje &amp; Poética</h3>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             SECCIÓN: PAQUETES Y PRECIOS
+        ================================== -->
+        <section class="pricing" id="paquetes">
+            <div class="container">
+                <!-- Encabezado de sección -->
+                <div class="pricing__header reveal">
+                    <span class="section-eyebrow">Tarifas Transparentes</span>
+                    <h2 class="section-title">Paquetes para Cada Ocasión</h2>
+                    <div class="pricing__divider" aria-hidden="true"></div>
+                </div>
+
+                <!-- Contenedor principal: 3 tarjetas + Banner lateral -->
+                <div class="pricing__layout">
+                    <div class="pricing__cards">
+                        <!-- Paquete 1: Básico -->
+                        <article class="pricing__card reveal">
+                            <div class="pricing__card-top">
+                                <div class="pricing__icon-box" aria-hidden="true">
+                                    <i class="fa-solid fa-camera"></i>
+                                </div>
+                                <span class="pricing__tier">Básico</span>
+                                <h3 class="pricing__name">Retrato</h3>
+                                <p class="pricing__summary">Sesiones personales, marcas individuales y retratos ejecutivos.</p>
+                                <ul class="pricing__features">
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        1 Hora de Sesión
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        15 Fotografías en Alta Definición
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        Retoque Editorial Incluido
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        Galería Privada Online
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pricing__card-bottom">
+                                <div class="pricing__price-box">
+                                    <span class="pricing__price-label">Inversión</span>
+                                    <p class="pricing__price">$199 <span class="pricing__period">/ sesión</span></p>
+                                </div>
+                                <button type="button" class="btn btn--outline pricing__btn" data-open-booking data-package="Básico — Retrato ($199)">
+                                    Elegir Básico
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Paquete 2: Estándar (Más Popular) -->
+                        <article class="pricing__card pricing__card--popular reveal">
+                            <span class="pricing__badge">Más Popular</span>
+                            <div class="pricing__card-top">
+                                <div class="pricing__icon-box pricing__icon-box--gold" aria-hidden="true">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <span class="pricing__tier">Estándar</span>
+                                <h3 class="pricing__name">Editorial &amp; Moda</h3>
+                                <p class="pricing__summary">Ideal para compromisos, campañas de moda y eventos privados.</p>
+                                <ul class="pricing__features">
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        3 Horas de Cobertura
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        45 Fotografías Editadas
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        Hasta 3 Cambios de Vestuario
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        Derechos Comerciales Básicos
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pricing__card-bottom">
+                                <div class="pricing__price-box">
+                                    <span class="pricing__price-label">Inversión</span>
+                                    <p class="pricing__price pricing__price--gold">$499 <span class="pricing__period">/ sesión</span></p>
+                                </div>
+                                <button type="button" class="btn btn--gold pricing__btn" data-open-booking data-package="Estándar — Editorial & Moda ($499)">
+                                    Elegir Estándar
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Paquete 3: Premium -->
+                        <article class="pricing__card reveal">
+                            <div class="pricing__card-top">
+                                <div class="pricing__icon-box" aria-hidden="true">
+                                    <i class="fa-solid fa-crown"></i>
+                                </div>
+                                <span class="pricing__tier">Premium</span>
+                                <h3 class="pricing__name">Bodas de Oro</h3>
+                                <p class="pricing__summary">Cobertura integral de tu gran día sin límites de tiempo.</p>
+                                <ul class="pricing__features">
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        Día Completo (Hasta 10 Horas)
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        2 Fotógrafos Principales
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        300+ Fotos en Alta Resolución
+                                    </li>
+                                    <li class="pricing__feature">
+                                        <i class="fa-solid fa-check pricing__check" aria-hidden="true"></i>
+                                        Álbum Fine Art 30x30 cm
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="pricing__card-bottom">
+                                <div class="pricing__price-box">
+                                    <span class="pricing__price-label">Inversión</span>
+                                    <p class="pricing__price">$999 <span class="pricing__period">/ evento</span></p>
+                                </div>
+                                <button type="button" class="btn btn--outline pricing__btn" data-open-booking data-package="Premium — Bodas de Oro ($999)">
+                                    Elegir Premium
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Banner fotográfico lateral para servicios personalizados -->
+                    <aside class="pricing__banner reveal" aria-label="Producciones a medida">
+                        <img
+                            src="img/foto_3.jpg"
+                            alt="Director de fotografía operando cámara profesional con estabilizador en exteriores"
+                            class="pricing__banner-image"
+                            width="800"
+                            height="1200"
+                            loading="lazy"
+                        />
+                        <div class="pricing__banner-overlay" aria-hidden="true"></div>
+                        <div class="pricing__banner-content">
+                            <span class="pricing__banner-tag">Producciones a Medida</span>
+                            <h3 class="pricing__banner-title">¿Requieres un servicio personalizado?</h3>
+                            <p class="pricing__banner-text">
+                                Diseñamos presupuestos a medida para marcas internacionales, rodajes en exteriores o destinos nupciales en todo el mundo.
+                            </p>
+                            <button type="button" class="pricing__banner-link" data-open-booking data-package="Producción Personalizada a Medida">
+                                <span>Hablar con un asesor</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             SECCIÓN: TESTIMONIOS
+        ================================== -->
+        <section class="testimonials" id="testimonios">
+            <div class="container">
+                <!-- Encabezado de sección -->
+                <div class="testimonials__header reveal">
+                    <span class="section-eyebrow">Palabras de Honor</span>
+                    <h2 class="section-title">Lo Que Dicen Nuestros Clientes</h2>
+                    <div class="testimonials__ornament" aria-hidden="true">
+                        <span class="testimonials__ornament-line"></span>
+                        <i class="fa-regular fa-gem testimonials__ornament-icon"></i>
+                        <span class="testimonials__ornament-line"></span>
+                    </div>
+                </div>
+
+                <!-- Grid de 3 tarjetas de testimonios -->
+                <div class="testimonials__grid">
+                    <!-- Testimonio 1 -->
+                    <article class="testimonials__card reveal">
+                        <div>
+                            <div class="testimonials__quote-icon" aria-hidden="true">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <p class="testimonials__comment">
+                                "¡Una experiencia absolutamente sublime! Las fotos de nuestra boda capturaron exactamente las lágrimas y las risas. Altamente profesional, puntual y con un tacto artístico excepcional."
+                            </p>
+                        </div>
+                        <div class="testimonials__footer">
+                            <div class="testimonials__author">
+                                <img
+                                    src="img/foto_2.jpg"
+                                    alt="Fotografía de perfil de Sarah Johnson"
+                                    class="testimonials__avatar"
+                                    width="80"
+                                    height="80"
+                                    loading="lazy"
+                                />
+                                <div>
+                                    <h3 class="testimonials__name">Sarah Johnson</h3>
+                                    <span class="testimonials__service">Sesión Nupcial</span>
+                                </div>
+                            </div>
+                            <div class="testimonials__stars" aria-label="Calificación: 5 de 5 estrellas">
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonio 2 -->
+                    <article class="testimonials__card reveal">
+                        <div>
+                            <div class="testimonials__quote-icon" aria-hidden="true">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <p class="testimonials__comment">
+                                "Un ojo impecable para los detalles y la luz natural. Supo transmitir la calidez de nuestro enlace familiar con una elegancia inolvidable. ¡Atesoraremos este trabajo para siempre!"
+                            </p>
+                        </div>
+                        <div class="testimonials__footer">
+                            <div class="testimonials__author">
+                                <img
+                                    src="img/foto_6.jpg"
+                                    alt="Fotografía de perfil de Michael & Emily"
+                                    class="testimonials__avatar"
+                                    width="80"
+                                    height="80"
+                                    loading="lazy"
+                                />
+                                <div>
+                                    <h3 class="testimonials__name">Michael &amp; Emily</h3>
+                                    <span class="testimonials__service">Celebración Aniversario</span>
+                                </div>
+                            </div>
+                            <div class="testimonials__stars" aria-label="Calificación: 5 de 5 estrellas">
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Testimonio 3 -->
+                    <article class="testimonials__card reveal">
+                        <div>
+                            <div class="testimonials__quote-icon" aria-hidden="true">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <p class="testimonials__comment">
+                                "Fotografía comercial de nivel mundial. Lograron reflejar el valor y sofisticación de nuestra nueva línea de accesorios. El retorno visual fue inmediato. ¡100% recomendado!"
+                            </p>
+                        </div>
+                        <div class="testimonials__footer">
+                            <div class="testimonials__author">
+                                <img
+                                    src="img/foto_3.jpg"
+                                    alt="Fotografía de perfil de David Thompson"
+                                    class="testimonials__avatar"
+                                    width="80"
+                                    height="80"
+                                    loading="lazy"
+                                />
+                                <div>
+                                    <h3 class="testimonials__name">David Thompson</h3>
+                                    <span class="testimonials__service">Director Creativo</span>
+                                </div>
+                            </div>
+                            <div class="testimonials__stars" aria-label="Calificación: 5 de 5 estrellas">
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             SECCIÓN: GALERÍA DE INSTAGRAM
+        ================================== -->
+        <section class="instagram" aria-label="Galería de Instagram">
+            <div class="container instagram__header">
+                <div>
+                    <p class="instagram__eyebrow">Síguenos en Instagram</p>
+                    <h2 class="instagram__handle">@lumiere.atelier.foto</h2>
+                </div>
+                <a class="instagram__profile-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-instagram instagram__profile-icon" aria-hidden="true"></i>
+                    <span>Ver Perfil</span>
+                </a>
+            </div>
+
+            <!-- Tira de fotografías -->
+            <div class="instagram__grid">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item" aria-label="Ver publicación de Instagram 1: Sesión editorial en estudio">
+                    <img src="img/foto_1.jpg" alt="Sesión de moda editorial en estudio blanco y negro" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item" aria-label="Ver publicación de Instagram 2: Retrato con iluminación dramática">
+                    <img src="img/foto_2.jpg" alt="Retrato femenino en estudio con contraluz cálido" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item" aria-label="Ver publicación de Instagram 3: Producción en estudio fotográfico">
+                    <img src="img/foto_4.jpg" alt="Equipo creativo durante sesión de iluminación en estudio" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item" aria-label="Ver publicación de Instagram 4: Escenografía y bodegón">
+                    <img src="img/foto_5.jpg" alt="Fotógrafa preparando set de producto en ciclorama" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item instagram__item--tablet" aria-label="Ver publicación de Instagram 5: Fotografía gastronómica publicitaria">
+                    <img src="img/foto_7.jpg" alt="Fotografía publicitaria de gastronomía gourmet sobre fondo negro" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item instagram__item--desktop" aria-label="Ver publicación de Instagram 6: Detrás de cámaras gastronómico">
+                    <img src="img/foto_9.jpg" alt="Fotógrafos capturando detalles de producto en mesa de estudio" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="instagram__item instagram__item--desktop" aria-label="Ver publicación de Instagram 7: Retrato artístico infantil">
+                    <img src="img/foto_12.jpg" alt="Retrato Fine Art con flores en estudio" class="instagram__image" width="400" height="400" loading="lazy" />
+                    <div class="instagram__overlay" aria-hidden="true">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==============================
+         SECCIÓN: FOOTER
+    ================================== -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Columna 1: Identidad y redes sociales -->
+                <div class="footer__col footer__col--brand">
+                    <a class="footer__brand" href="#inicio" aria-label="Lumière Atelier Fotográfico">
+                        <div class="header__logo-emblem header__logo-emblem--sm" aria-hidden="true">
+                            <div class="header__logo-diamond">
+                                <span class="header__logo-dot"></span>
+                            </div>
+                        </div>
+                        <span class="footer__brand-name">LUMIÈRE</span>
+                    </a>
+                    <p class="footer__bio">
+                        Capturando momentos reales y creando recuerdos atemporales. Permítenos contar tu historia personal a través de nuestro lente con excelencia cinematográfica.
+                    </p>
+                    <div class="footer__socials">
+                        <a class="footer__social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Facebook de Lumière">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a class="footer__social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Instagram de Lumière">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a class="footer__social-link" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Pinterest de Lumière">
+                            <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+                        </a>
+                        <a class="footer__social-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar YouTube de Lumière">
+                            <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="footer__col">
+                    <h3 class="footer__heading">Enlaces Rápidos</h3>
+                    <ul class="footer__list">
+                        <li><a class="footer__link" href="#inicio">Sobre Nosotros</a></li>
+                        <li><a class="footer__link" href="#servicios">Servicios</a></li>
+                        <li><a class="footer__link" href="#portafolio">Portafolio</a></li>
+                        <li><a class="footer__link" href="#paquetes">Paquetes</a></li>
+                        <li><a class="footer__link" href="#testimonios">Testimonios</a></li>
+                        <li><a class="footer__link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Especialidades -->
+                <div class="footer__col">
+                    <h3 class="footer__heading">Especialidades</h3>
+                    <ul class="footer__list">
+                        <li><a class="footer__link" href="#portafolio">Fotografía de Bodas &amp; Compromisos</a></li>
+                        <li><a class="footer__link" href="#portafolio">Retratos Artísticos y Corporativos</a></li>
+                        <li><a class="footer__link" href="#portafolio">Eventos &amp; Galas Exclusivas</a></li>
+                        <li><a class="footer__link" href="#portafolio">Fotografía de Producto &amp; Publicidad</a></li>
+                        <li><a class="footer__link" href="#portafolio">Editorial &amp; Pasarela de Moda</a></li>
+                        <li><a class="footer__link" href="#portafolio">Exteriores &amp; Expediciones de Naturaleza</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Boletín exclusivo -->
+                <div class="footer__col">
+                    <h3 class="footer__heading">Boletín Exclusivo</h3>
+                    <p class="footer__newsletter-text">
+                        Suscríbete para recibir invitaciones a exposiciones, fechas prioritarias y consejos de fotografía.
+                    </p>
+                    <form class="footer__form" id="newsletter-form" novalidate>
+                        <div class="footer__input-group">
+                            <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+                            <input
+                                type="email"
+                                id="newsletter-email"
+                                name="email"
+                                class="footer__input"
+                                placeholder="Introduce tu correo electrónico"
+                                required
+                                autocomplete="email"
+                            />
+                            <button type="submit" class="footer__submit" aria-label="Suscribirse al boletín">
+                                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <p class="footer__feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Barra inferior de Copyright -->
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 Lumière Atelier Fotográfico. Todos los derechos reservados.</p>
+                <div class="footer__legal">
+                    <a class="footer__legal-link" href="#terminos" data-legal-modal="terminos">Términos y Condiciones</a>
+                    <a class="footer__legal-link" href="#privacidad" data-legal-modal="privacidad">Política de Privacidad</a>
+                    <span class="footer__credit">
+                        Diseñado con <i class="fa-solid fa-heart footer__heart" aria-hidden="true"></i> para Arte Visual
+                    </span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==============================
+         COMPONENTE: MODAL DE RESERVA
+    ================================== -->
+    <div class="modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title" aria-hidden="true">
+        <div class="modal__backdrop" data-close-modal></div>
+        <div class="modal__dialog">
+            <button type="button" class="modal__close" data-close-modal aria-label="Cerrar ventana de reserva">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <div class="modal__header">
+                <span class="section-eyebrow">Reserva Tu Fecha</span>
+                <h2 class="modal__title" id="booking-modal-title">Solicitar Sesión Fotográfica</h2>
+                <p class="modal__subtitle">Completa tus datos y nuestro director de estudio confirmará disponibilidad en menos de 24 horas.</p>
+            </div>
+            <form class="modal__form" id="booking-form" novalidate>
+                <div class="modal__field">
+                    <label for="booking-name" class="modal__label">Nombre Completo *</label>
+                    <input type="text" id="booking-name" name="name" class="modal__input" placeholder="Ej. Elena Mendoza" required />
+                </div>
+                <div class="modal__row">
+                    <div class="modal__field">
+                        <label for="booking-email" class="modal__label">Correo Electrónico *</label>
+                        <input type="email" id="booking-email" name="email" class="modal__input" placeholder="nombre@correo.com" required />
+                    </div>
+                    <div class="modal__field">
+                        <label for="booking-phone" class="modal__label">Teléfono *</label>
+                        <input type="tel" id="booking-phone" name="phone" class="modal__input" placeholder="+34 600 000 000" required />
+                    </div>
+                </div>
+                <div class="modal__row">
+                    <div class="modal__field">
+                        <label for="booking-package" class="modal__label">Paquete o Servicio *</label>
+                        <select id="booking-package" name="package" class="modal__input modal__select" required>
+                            <option value="Básico — Retrato ($199)">Básico — Retrato ($199 / sesión)</option>
+                            <option value="Estándar — Editorial & Moda ($499)">Estándar — Editorial &amp; Moda ($499 / sesión)</option>
+                            <option value="Premium — Bodas de Oro ($999)">Premium — Bodas de Oro ($999 / evento)</option>
+                            <option value="Producción Personalizada a Medida">Producción Personalizada a Medida</option>
+                        </select>
+                    </div>
+                    <div class="modal__field">
+                        <label for="booking-date" class="modal__label">Fecha Estimada *</label>
+                        <input type="date" id="booking-date" name="date" class="modal__input" required />
+                    </div>
+                </div>
+                <div class="modal__field">
+                    <label for="booking-message" class="modal__label">Detalles de tu proyecto</label>
+                    <textarea id="booking-message" name="message" class="modal__input modal__textarea" rows="3" placeholder="Cuéntanos ubicación, idea creativa o requerimientos especiales..."></textarea>
+                </div>
+                <p class="modal__feedback" id="booking-feedback" role="status" aria-live="polite"></p>
+                <div class="modal__actions">
+                    <button type="submit" class="btn btn--gold modal__submit">Confirmar Solicitud</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==============================
+         COMPONENTE: LIGHTBOX PORTAFOLIO
+    ================================== -->
+    <div class="lightbox" id="portfolio-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada del portafolio" aria-hidden="true">
+        <div class="lightbox__backdrop" data-close-lightbox></div>
+        <div class="lightbox__content">
+            <button type="button" class="lightbox__close" data-close-lightbox aria-label="Cerrar imagen">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <img src="" alt="" class="lightbox__image" id="lightbox-img" />
+            <div class="lightbox__caption">
+                <span class="lightbox__category" id="lightbox-category"></span>
+                <h3 class="lightbox__title" id="lightbox-title"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script principal Vanilla JS -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>

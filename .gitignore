@@ -1,0 +1,19 @@
+# Documentación interna / notas que no son necesarias para el funcionamiento de la web
+documento_tecnico.txt
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.bak

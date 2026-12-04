@@ -1,0 +1,310 @@
+/* ==========================================================================
+   LUMIÈRE ATELIER FOTOGRÁFICO — MEDIA QUERIES (MOBILE FIRST)
+   Breakpoints:
+   - Móviles amplios: >= 480px
+   - Tablets: >= 768px
+   - Laptops: >= 1024px
+   - Escritorio amplio: >= 1280px / 1440px
+   ========================================================================== */
+
+/* ==============================
+   MÓVILES AMPLIOS (>= 480px)
+================================== */
+@media (min-width: 480px) {
+    .header__cta {
+        display: inline-flex;
+    }
+
+    .hero__image {
+        height: 480px;
+    }
+
+    .instagram__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .instagram__item--tablet {
+        display: block;
+    }
+}
+
+/* ==============================
+   TABLETS (>= 768px)
+================================== */
+@media (min-width: 768px) {
+    .container {
+        padding-inline: 2rem;
+    }
+
+    /* Top Bar visible en tablet y escritorio */
+    .topbar {
+        display: block;
+    }
+
+    .topbar__motto {
+        display: none; /* Se muestra completo en pantallas amplias para evitar saturación en 768px */
+    }
+
+    .topbar__divider {
+        display: none;
+    }
+
+    /* Hero */
+    .hero {
+        padding-top: 3rem;
+        padding-bottom: 5rem;
+    }
+
+    .hero__image {
+        height: 540px;
+    }
+
+    /* Servicios: 3 columnas con divisores sutiles */
+    .services__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.25rem 0;
+    }
+
+    .services__item {
+        padding-inline: 1rem;
+        border-right: 1px solid rgba(39, 39, 46, 0.45);
+    }
+
+    .services__item:nth-child(3n) {
+        border-right: none;
+    }
+
+    /* Portafolio: Encabezado en fila y grid de 3 columnas */
+    .portfolio {
+        padding-block: 5.5rem;
+    }
+
+    .portfolio__header {
+        flex-direction: row;
+        align-items: flex-end;
+        margin-bottom: 3rem;
+    }
+
+    .portfolio__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .portfolio__card {
+        height: 420px;
+    }
+
+    .portfolio__card--wide {
+        grid-column: span 1;
+    }
+
+    /* Paquetes: 3 tarjetas en paralelo */
+    .pricing {
+        padding-block: 5.5rem;
+    }
+
+    .pricing__cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.25rem;
+    }
+
+    /* Testimonios: 3 columnas */
+    .testimonials {
+        padding-block: 5.5rem;
+    }
+
+    .testimonials__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    /* Instagram: 7 columnas como en la referencia de Stitch */
+    .instagram__header {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .instagram__grid {
+        grid-template-columns: repeat(7, 1fr);
+    }
+
+    .instagram__item {
+        height: 9rem;
+    }
+
+    .instagram__item--desktop {
+        display: block;
+    }
+
+    /* Footer: 2 columnas en tablet */
+    .footer__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer__bottom {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    /* Modal form en 2 columnas */
+    .modal__row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .modal__dialog {
+        padding: 2.25rem;
+    }
+}
+
+/* ==============================
+   LAPTOPS (>= 1024px)
+================================== */
+@media (min-width: 1024px) {
+    /* Top Bar con frase institucional visible */
+    .topbar__motto,
+    .topbar__divider {
+        display: inline;
+    }
+
+    /* Navegación de escritorio */
+    .header__toggle {
+        display: none;
+    }
+
+    .header__nav {
+        position: static;
+        background: transparent;
+        backdrop-filter: none;
+        border-bottom: none;
+        padding: 0;
+        transform: none;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .header__menu {
+        flex-direction: row;
+        align-items: center;
+        gap: 2.25rem;
+    }
+
+    .header__link {
+        font-size: 0.75rem;
+    }
+
+    .header__cta {
+        padding: 0.75rem 1.5rem;
+    }
+
+    /* Hero de 2 columnas (6 + 6) */
+    .hero {
+        padding-top: 3rem;
+        padding-bottom: 6rem;
+    }
+
+    .hero__grid {
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2rem;
+    }
+
+    .hero__content {
+        grid-column: span 6;
+    }
+
+    .hero__visual {
+        grid-column: span 6;
+    }
+
+    .hero__image {
+        height: 560px;
+    }
+
+    /* Servicios: 6 columnas en una sola fila con divisores */
+    .services__grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 0;
+    }
+
+    .services__item {
+        border-right: 1px solid rgba(39, 39, 46, 0.45);
+    }
+
+    .services__item:nth-child(3n) {
+        border-right: 1px solid rgba(39, 39, 46, 0.45);
+    }
+
+    .services__item:last-child {
+        border-right: none;
+    }
+
+    /* Portafolio: 5 columnas curadas exactamente como Stitch AI */
+    .portfolio {
+        padding-block: 6rem;
+    }
+
+    .portfolio__grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1rem;
+    }
+
+    /* Paquetes + Banner lateral (8 columnas tarjetas + 4 columnas banner) */
+    .pricing {
+        padding-block: 6rem;
+    }
+
+    .pricing__layout {
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2rem;
+        align-items: stretch;
+    }
+
+    .pricing__cards {
+        grid-column: span 8;
+        gap: 1.5rem;
+    }
+
+    .pricing__banner {
+        grid-column: span 4;
+        min-height: 100%;
+    }
+
+    /* Testimonios */
+    .testimonials {
+        padding-block: 6rem;
+    }
+
+    .testimonials__grid {
+        gap: 2rem;
+    }
+
+    /* Footer de 12 columnas (4 + 2 + 3 + 3) */
+    .footer__grid {
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2.5rem;
+    }
+
+    .footer__col--brand {
+        grid-column: span 4;
+    }
+
+    .footer__col:nth-child(2) {
+        grid-column: span 2;
+    }
+
+    .footer__col:nth-child(3) {
+        grid-column: span 3;
+    }
+
+    .footer__col:nth-child(4) {
+        grid-column: span 3;
+    }
+}
+
+/* ==============================
+   ESCRITORIO AMPLIO (>= 1440px)
+================================== */
+@media (min-width: 1440px) {
+    .hero__title {
+        font-size: 4.5rem;
+    }
+}
